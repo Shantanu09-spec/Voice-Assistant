@@ -36,8 +36,32 @@ A voice-controlled AI assistant built with Python, using Groq API for AI respons
 
 ## Usage
 
-- Say commands like "Open YouTube", "What time is it?", or ask questions for AI responses.
-- Say "exit" to quit.
+The assistant listens for voice commands continuously. Speak clearly into your microphone.
+
+### Supported Commands
+
+#### Website Opening
+
+#### Application Opening
+
+#### Other Commands
+- "Play Music" (opens a YouTube music video)
+- "What time is it?" or "Time" (tells current time)
+
+#### AI Chat
+For any unrecognized command, the assistant will use AI to respond. Ask questions like:
+- "What's the weather today?"
+- "Tell me a joke"
+- "Explain quantum physics"
+
+#### Exit
+- Say "exit" to quit the assistant.
+
+### Tips
+- Ensure your microphone is working and not muted.
+- Speak naturally but clearly.
+- Conversations are saved in the `AI/` folder for reference.
+- The assistant uses Windows speech synthesis for responses.
 
 ## Requirements
 
@@ -45,6 +69,3 @@ A voice-controlled AI assistant built with Python, using Groq API for AI respons
 - Microphone for voice input
 - Windows (due to win32com for speech synthesis)
 
-## License
-
-[Add your license here]
