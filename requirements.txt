@@ -1,0 +1,5 @@
+groq
+speechrecognition
+pywin32
+python-dotenv
+webbrowser
